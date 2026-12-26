@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Book">
+  <path d="M26 56 Q62 42 100 58 Q138 42 174 56 L174 148 Q138 134 100 150 Q62 134 26 148 Z" fill="#4DABF7" stroke="#3B2F2F" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M36 62 Q66 50 100 64 L100 142 Q66 128 36 140 Z" fill="#FFFDF5" stroke="#3B2F2F" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M164 62 Q134 50 100 64 L100 142 Q134 128 164 140 Z" fill="#FFFDF5" stroke="#3B2F2F" stroke-width="4.5" stroke-linejoin="round"/>
+  <polygon points="68,84 72,94 82,94 74,100 77,110 68,104 59,110 62,100 54,94 64,94" fill="#FFD43B" stroke="#3B2F2F" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M114 84 L150 82 M114 100 L150 98 M114 116 L142 114" stroke="#ADB5BD" stroke-width="5" stroke-linecap="round"/>
+</svg>

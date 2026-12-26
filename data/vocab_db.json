@@ -1,0 +1,323 @@
+{
+  "version": "1.0.0",
+  "categories": [
+    {
+      "id": "fruits",
+      "label": "Fruits",
+      "labelZh": "水果",
+      "emoji": "🍎",
+      "color": "#FF6B6B"
+    },
+    {
+      "id": "animals",
+      "label": "Animals",
+      "labelZh": "動物",
+      "emoji": "🐶",
+      "color": "#4ECDC4"
+    },
+    {
+      "id": "colors",
+      "label": "Colors",
+      "labelZh": "顏色",
+      "emoji": "🎨",
+      "color": "#FFD93D"
+    },
+    {
+      "id": "daily",
+      "label": "Daily",
+      "labelZh": "生活",
+      "emoji": "🚗",
+      "color": "#6C5CE7"
+    }
+  ],
+  "items": [
+    {
+      "id": "fruit_apple",
+      "category": "fruits",
+      "level": 1,
+      "word": "Apple",
+      "phonics": "A",
+      "phonicsSound": "a",
+      "sentence": "I see a red apple.",
+      "image": "./assets/images/apple.svg",
+      "fallbackEmoji": "🍎",
+      "confusables": ["fruit_peach", "fruit_strawberry", "fruit_watermelon"]
+    },
+    {
+      "id": "fruit_banana",
+      "category": "fruits",
+      "level": 1,
+      "word": "Banana",
+      "phonics": "B",
+      "phonicsSound": "b",
+      "sentence": "The yellow banana is sweet.",
+      "image": "./assets/images/banana.svg",
+      "fallbackEmoji": "🍌",
+      "confusables": ["fruit_peach", "fruit_apple", "fruit_grape"]
+    },
+    {
+      "id": "fruit_grape",
+      "category": "fruits",
+      "level": 1,
+      "word": "Grape",
+      "phonics": "G",
+      "phonicsSound": "g",
+      "sentence": "I like purple grapes.",
+      "image": "./assets/images/grape.svg",
+      "fallbackEmoji": "🍇",
+      "confusables": ["fruit_apple", "fruit_strawberry", "fruit_watermelon"]
+    },
+    {
+      "id": "fruit_peach",
+      "category": "fruits",
+      "level": 2,
+      "word": "Peach",
+      "phonics": "P",
+      "phonicsSound": "p",
+      "sentence": "This pink peach is soft.",
+      "image": "./assets/images/peach.svg",
+      "fallbackEmoji": "🍑",
+      "confusables": ["fruit_apple", "fruit_strawberry", "fruit_banana"]
+    },
+    {
+      "id": "fruit_strawberry",
+      "category": "fruits",
+      "level": 2,
+      "word": "Strawberry",
+      "phonics": "S",
+      "phonicsSound": "s",
+      "sentence": "A yummy red strawberry!",
+      "image": "./assets/images/strawberry.svg",
+      "fallbackEmoji": "🍓",
+      "confusables": ["fruit_apple", "fruit_watermelon", "fruit_peach"]
+    },
+    {
+      "id": "fruit_watermelon",
+      "category": "fruits",
+      "level": 3,
+      "word": "Watermelon",
+      "phonics": "W",
+      "phonicsSound": "w",
+      "sentence": "Look at the big watermelon!",
+      "image": "./assets/images/watermelon.svg",
+      "fallbackEmoji": "🍉",
+      "confusables": ["fruit_strawberry", "fruit_apple", "fruit_grape"]
+    },
+    {
+      "id": "animal_bear",
+      "category": "animals",
+      "level": 1,
+      "word": "Bear",
+      "phonics": "B",
+      "phonicsSound": "b",
+      "sentence": "The big brown bear waves.",
+      "image": "./assets/images/bear.svg",
+      "fallbackEmoji": "🐻",
+      "confusables": ["animal_dog", "animal_elephant", "animal_cat"]
+    },
+    {
+      "id": "animal_cat",
+      "category": "animals",
+      "level": 1,
+      "word": "Cat",
+      "phonics": "C",
+      "phonicsSound": "c",
+      "sentence": "The cute cat says meow.",
+      "image": "./assets/images/cat.svg",
+      "fallbackEmoji": "🐱",
+      "confusables": ["animal_dog", "animal_rabbit", "animal_bear"]
+    },
+    {
+      "id": "animal_dog",
+      "category": "animals",
+      "level": 1,
+      "word": "Dog",
+      "phonics": "D",
+      "phonicsSound": "d",
+      "sentence": "The happy dog says woof.",
+      "image": "./assets/images/dog.svg",
+      "fallbackEmoji": "🐶",
+      "confusables": ["animal_cat", "animal_bear", "animal_rabbit"]
+    },
+    {
+      "id": "animal_elephant",
+      "category": "animals",
+      "level": 2,
+      "word": "Elephant",
+      "phonics": "E",
+      "phonicsSound": "e",
+      "sentence": "The gray elephant is big.",
+      "image": "./assets/images/elephant.svg",
+      "fallbackEmoji": "🐘",
+      "confusables": ["animal_bear", "animal_fish", "animal_dog"]
+    },
+    {
+      "id": "animal_fish",
+      "category": "animals",
+      "level": 2,
+      "word": "Fish",
+      "phonics": "F",
+      "phonicsSound": "f",
+      "sentence": "The little fish can swim.",
+      "image": "./assets/images/fish.svg",
+      "fallbackEmoji": "🐟",
+      "confusables": ["animal_elephant", "animal_rabbit", "animal_cat"]
+    },
+    {
+      "id": "animal_rabbit",
+      "category": "animals",
+      "level": 3,
+      "word": "Rabbit",
+      "phonics": "R",
+      "phonicsSound": "r",
+      "sentence": "The white rabbit can hop.",
+      "image": "./assets/images/rabbit.svg",
+      "fallbackEmoji": "🐰",
+      "confusables": ["animal_cat", "animal_dog", "animal_bear"]
+    },
+    {
+      "id": "color_red",
+      "category": "colors",
+      "level": 1,
+      "word": "Red",
+      "phonics": "R",
+      "phonicsSound": "r",
+      "sentence": "Red like a shiny apple.",
+      "image": "./assets/images/red.svg",
+      "fallbackEmoji": "🔴",
+      "confusables": ["color_orange", "color_purple", "color_yellow"]
+    },
+    {
+      "id": "color_blue",
+      "category": "colors",
+      "level": 1,
+      "word": "Blue",
+      "phonics": "B",
+      "phonicsSound": "b",
+      "sentence": "Blue like the big sky.",
+      "image": "./assets/images/blue.svg",
+      "fallbackEmoji": "🔵",
+      "confusables": ["color_purple", "color_green", "color_red"]
+    },
+    {
+      "id": "color_yellow",
+      "category": "colors",
+      "level": 1,
+      "word": "Yellow",
+      "phonics": "Y",
+      "phonicsSound": "y",
+      "sentence": "Yellow like the bright sun.",
+      "image": "./assets/images/yellow.svg",
+      "fallbackEmoji": "🟡",
+      "confusables": ["color_orange", "color_green", "color_red"]
+    },
+    {
+      "id": "color_green",
+      "category": "colors",
+      "level": 2,
+      "word": "Green",
+      "phonics": "G",
+      "phonicsSound": "g",
+      "sentence": "Green like a tall tree.",
+      "image": "./assets/images/green.svg",
+      "fallbackEmoji": "🟢",
+      "confusables": ["color_blue", "color_yellow", "color_purple"]
+    },
+    {
+      "id": "color_orange",
+      "category": "colors",
+      "level": 2,
+      "word": "Orange",
+      "phonics": "O",
+      "phonicsSound": "o",
+      "sentence": "Orange like a bouncy ball.",
+      "image": "./assets/images/orange.svg",
+      "fallbackEmoji": "🟠",
+      "confusables": ["color_red", "color_yellow", "color_purple"]
+    },
+    {
+      "id": "color_purple",
+      "category": "colors",
+      "level": 3,
+      "word": "Purple",
+      "phonics": "P",
+      "phonicsSound": "p",
+      "sentence": "Purple like yummy grapes.",
+      "image": "./assets/images/purple.svg",
+      "fallbackEmoji": "🟣",
+      "confusables": ["color_blue", "color_red", "color_green"]
+    },
+    {
+      "id": "daily_car",
+      "category": "daily",
+      "level": 1,
+      "word": "Car",
+      "phonics": "C",
+      "phonicsSound": "c",
+      "sentence": "The little car goes zoom!",
+      "image": "./assets/images/car.svg",
+      "fallbackEmoji": "🚗",
+      "confusables": ["daily_hat", "daily_book", "daily_tree"]
+    },
+    {
+      "id": "daily_book",
+      "category": "daily",
+      "level": 1,
+      "word": "Book",
+      "phonics": "B",
+      "phonicsSound": "b",
+      "sentence": "Let us read a fun book.",
+      "image": "./assets/images/book.svg",
+      "fallbackEmoji": "📖",
+      "confusables": ["daily_hat", "daily_milk", "daily_car"]
+    },
+    {
+      "id": "daily_sun",
+      "category": "daily",
+      "level": 1,
+      "word": "Sun",
+      "phonics": "S",
+      "phonicsSound": "s",
+      "sentence": "The warm sun is smiling.",
+      "image": "./assets/images/sun.svg",
+      "fallbackEmoji": "☀️",
+      "confusables": ["daily_tree", "daily_hat", "daily_car"]
+    },
+    {
+      "id": "daily_hat",
+      "category": "daily",
+      "level": 2,
+      "word": "Hat",
+      "phonics": "H",
+      "phonicsSound": "h",
+      "sentence": "Put on your cozy hat.",
+      "image": "./assets/images/hat.svg",
+      "fallbackEmoji": "🎩",
+      "confusables": ["daily_book", "daily_milk", "daily_car"]
+    },
+    {
+      "id": "daily_milk",
+      "category": "daily",
+      "level": 2,
+      "word": "Milk",
+      "phonics": "M",
+      "phonicsSound": "m",
+      "sentence": "Drink a cup of fresh milk.",
+      "image": "./assets/images/milk.svg",
+      "fallbackEmoji": "🥛",
+      "confusables": ["daily_book", "daily_hat", "daily_sun"]
+    },
+    {
+      "id": "daily_tree",
+      "category": "daily",
+      "level": 3,
+      "word": "Tree",
+      "phonics": "T",
+      "phonicsSound": "t",
+      "sentence": "Look at the big green tree.",
+      "image": "./assets/images/tree.svg",
+      "fallbackEmoji": "🌳",
+      "confusables": ["daily_sun", "daily_car", "daily_book"]
+    }
+  ]
+}

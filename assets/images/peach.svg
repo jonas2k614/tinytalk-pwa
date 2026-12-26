@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Peach">
+  <path d="M100 50 C100 34 106 26 112 24" fill="none" stroke="#8D5524" stroke-width="7" stroke-linecap="round"/>
+  <path d="M102 44 C122 24 148 28 150 44 C134 56 112 56 102 44 Z" fill="#52B788" stroke="#3B2F2F" stroke-width="5.5" stroke-linejoin="round"/>
+  <path d="M100 54 C74 42 40 60 38 100 C36 138 72 164 100 176 C128 164 164 138 162 100 C160 60 126 42 100 54 Z" fill="#FF9F87" stroke="#3B2F2F" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M100 56 C82 76 80 112 96 140" fill="none" stroke="#FF6F61" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+  <ellipse cx="64" cy="86" rx="10" ry="16" transform="rotate(-15 64 86)" fill="#FFD6C9" opacity="0.75"/>
+  <circle cx="81" cy="110" r="5.5" fill="#3B2F2F"/>
+  <circle cx="79.2" cy="108.2" r="1.9" fill="#FFFFFF"/>
+  <circle cx="123" cy="110" r="5.5" fill="#3B2F2F"/>
+  <circle cx="121.2" cy="108.2" r="1.9" fill="#FFFFFF"/>
+  <ellipse cx="74" cy="119" rx="7" ry="4.2" fill="#FF5D8F" opacity="0.65"/>
+  <ellipse cx="130" cy="119" rx="7" ry="4.2" fill="#FF5D8F" opacity="0.65"/>
+  <path d="M 92 117 Q 102 127 112 117" fill="none" stroke="#3B2F2F" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

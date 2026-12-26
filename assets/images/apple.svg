@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Apple">
+  <path d="M100 58 C100 36 108 26 116 24" fill="none" stroke="#8D5524" stroke-width="8" stroke-linecap="round"/>
+  <path d="M104 42 C122 24 146 28 148 44 C132 54 114 54 104 42 Z" fill="#52B788" stroke="#3B2F2F" stroke-width="5.5" stroke-linejoin="round"/>
+  <path d="M100 58 C78 44 42 54 38 96 C34 140 62 176 86 174 C94 173 97 169 100 169 C103 169 106 173 114 174 C138 176 166 140 162 96 C158 54 122 44 100 58 Z" fill="#FF595E" stroke="#3B2F2F" stroke-width="6" stroke-linejoin="round"/>
+  <ellipse cx="64" cy="86" rx="10" ry="18" transform="rotate(-18 64 86)" fill="#FF9AA2" opacity="0.65"/>
+  <circle cx="78" cy="114" r="5.5" fill="#3B2F2F"/>
+  <circle cx="76.2" cy="112.2" r="1.9" fill="#FFFFFF"/>
+  <circle cx="122" cy="114" r="5.5" fill="#3B2F2F"/>
+  <circle cx="120.2" cy="112.2" r="1.9" fill="#FFFFFF"/>
+  <ellipse cx="71" cy="123" rx="7" ry="4.2" fill="#FFB3C1" opacity="0.65"/>
+  <ellipse cx="129" cy="123" rx="7" ry="4.2" fill="#FFB3C1" opacity="0.65"/>
+  <path d="M 89 121 Q 100 131 111 121" fill="none" stroke="#3B2F2F" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

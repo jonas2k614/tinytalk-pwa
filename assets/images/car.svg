@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Car">
+  <path d="M54 96 L72 60 Q76 54 86 54 L122 54 Q132 54 138 62 L152 96 Z" fill="#FF595E" stroke="#3B2F2F" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M68 94 L80 66 L100 66 L100 94 Z" fill="#BAE6FD" stroke="#3B2F2F" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M108 94 L108 66 L128 66 L140 94 Z" fill="#BAE6FD" stroke="#3B2F2F" stroke-width="4.5" stroke-linejoin="round"/>
+  <rect x="26" y="94" width="148" height="44" rx="18" fill="#FF595E" stroke="#3B2F2F" stroke-width="6"/>
+  <circle cx="164" cy="112" r="7" fill="#FFE066" stroke="#3B2F2F" stroke-width="4"/>
+  <circle cx="64" cy="142" r="20" fill="#3B2F2F" stroke="#3B2F2F" stroke-width="5"/>
+  <circle cx="64" cy="142" r="8" fill="#E5E7EB"/>
+  <circle cx="136" cy="142" r="20" fill="#3B2F2F" stroke="#3B2F2F" stroke-width="5"/>
+  <circle cx="136" cy="142" r="8" fill="#E5E7EB"/>
+  <path d="M88 114 Q100 124 112 114" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>TinyTalk — Kids English Play</title>
+  <meta name="description" content="Offline-first preschool English learning PWA game for ages 4.5 to 6.">
+  <meta name="theme-color" content="#FF6B6B">
+
+  <!-- PWA Manifest & Icons (all relative paths for GitHub Pages compatibility) -->
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/icons/icon-192.png">
+
+  <!-- iOS Safari PWA Support -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="TinyTalk">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/icons/apple-touch-icon.png">
+
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- ==================== VIEW: WELCOME / AUDIO UNLOCK ==================== -->
+    <section id="view-welcome" class="view view-welcome is-active" aria-label="Welcome">
+      <div class="welcome-top">
+        <div class="brand-badge">TinyTalk</div>
+        <button
+          type="button"
+          class="parent-gate-btn"
+          data-parent-gate
+          aria-label="家長設定（長按 2 秒）"
+        >
+          <svg class="gate-ring" viewBox="0 0 48 48" aria-hidden="true">
+            <circle class="gate-ring-bg" cx="24" cy="24" r="20"></circle>
+            <circle class="gate-ring-progress" cx="24" cy="24" r="20"></circle>
+          </svg>
+          <span class="gate-icon" aria-hidden="true">⚙️</span>
+        </button>
+      </div>
+
+      <div class="welcome-hero">
+        <div class="mascot-bubble" aria-hidden="true">
+          <img src="./assets/images/sun.svg" alt="" class="mascot-img" draggable="false">
+        </div>
+        <h1 class="welcome-title">TinyTalk</h1>
+        <div class="welcome-friends" aria-hidden="true">
+          <span>🍎</span>
+          <span>🐶</span>
+          <span>🎨</span>
+          <span>🚗</span>
+        </div>
+      </div>
+
+      <div class="welcome-actions">
+        <button id="btn-start-play" type="button" class="play-cta-btn">
+          <span class="play-triangle" aria-hidden="true">▶</span>
+          <span>PLAY</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: HOME HUB ==================== -->
+    <section id="view-home" class="view view-home" aria-label="Home">
+      <header class="top-bar">
+        <div class="top-stats">
+          <div class="stat-pill stat-stars" aria-label="Total stars">
+            <span aria-hidden="true">⭐</span>
+            <span id="home-star-count">0</span>
+          </div>
+          <div id="home-crown-pill" class="stat-pill stat-crowns is-hidden" aria-label="Total crowns">
+            <span aria-hidden="true">👑</span>
+            <span id="home-crown-count">0</span>
+          </div>
+        </div>
+
+        <button
+          type="button"
+          class="parent-gate-btn"
+          data-parent-gate
+          aria-label="家長設定（長按 2 秒）"
+        >
+          <svg class="gate-ring" viewBox="0 0 48 48" aria-hidden="true">
+            <circle class="gate-ring-bg" cx="24" cy="24" r="20"></circle>
+            <circle class="gate-ring-progress" cx="24" cy="24" r="20"></circle>
+          </svg>
+          <span class="gate-icon" aria-hidden="true">⚙️</span>
+        </button>
+      </header>
+
+      <main class="home-modes">
+        <button id="mode-btn-explore" type="button" class="mode-card mode-explore" data-mode="explore">
+          <div class="mode-icon-wrap" aria-hidden="true">📖</div>
+          <div class="mode-text">
+            <span class="mode-title">Explore</span>
+            <span class="mode-sub">Look &amp; Tap</span>
+          </div>
+          <span class="mode-arrow" aria-hidden="true">➜</span>
+        </button>
+
+        <button id="mode-btn-listen" type="button" class="mode-card mode-listen" data-mode="listen">
+          <span class="recommend-badge is-hidden" aria-hidden="true">★</span>
+          <div class="mode-icon-wrap" aria-hidden="true">🎧</div>
+          <div class="mode-text">
+            <span class="mode-title">Listen &amp; Find</span>
+            <span class="mode-sub">Where is it?</span>
+          </div>
+          <span class="mode-arrow" aria-hidden="true">➜</span>
+        </button>
+
+        <button id="mode-btn-challenge" type="button" class="mode-card mode-challenge" data-mode="challenge">
+          <span class="recommend-badge is-hidden" aria-hidden="true">★</span>
+          <div class="mode-icon-wrap" aria-hidden="true">🔤</div>
+          <div class="mode-text">
+            <span class="mode-title">ABC &amp; Story</span>
+            <span class="mode-sub">Letters &amp; Sentences</span>
+          </div>
+          <span class="mode-arrow" aria-hidden="true">➜</span>
+        </button>
+      </main>
+
+      <footer class="home-footer">
+        <button id="btn-open-stickers" type="button" class="sticker-banner-btn">
+          <span class="sticker-banner-icon" aria-hidden="true">🏆</span>
+          <span class="sticker-banner-label">Stickers</span>
+          <span id="home-sticker-progress" class="sticker-banner-count">0 / 24</span>
+        </button>
+      </footer>
+    </section>
+
+    <!-- ==================== VIEW: CATEGORY / SUBMODE PICKER ==================== -->
+    <section id="view-picker" class="view view-picker" aria-label="Choose topic">
+      <header class="top-bar">
+        <button type="button" class="icon-btn home-nav-btn" data-nav="home" aria-label="Back to home">
+          <span aria-hidden="true">🏠</span>
+        </button>
+        <div id="picker-title" class="top-title-pill">Explore</div>
+        <div class="top-spacer"></div>
+      </header>
+
+      <main class="picker-body">
+        <!-- Shown only for Challenge (Mode 3) -->
+        <div id="challenge-submode-bar" class="submode-toggle is-hidden" role="group" aria-label="Challenge type">
+          <button type="button" class="submode-btn is-selected" data-submode="phonics">
+            <span class="submode-emoji" aria-hidden="true">🔤</span>
+            <span>ABC</span>
+          </button>
+          <button type="button" class="submode-btn" data-submode="sentence">
+            <span class="submode-emoji" aria-hidden="true">💬</span>
+            <span>Story</span>
+          </button>
+        </div>
+
+        <!-- Shown for Quiz modes (Listen / Challenge) -->
+        <button id="picker-all-btn" type="button" class="category-all-btn is-hidden" data-category="all">
+          <span class="cat-emoji" aria-hidden="true">🌈</span>
+          <span class="cat-label">All Mix!</span>
+        </button>
+
+        <!-- 4 Category Cards -->
+        <div id="picker-grid" class="category-grid"></div>
+      </main>
+    </section>
+
+    <!-- ==================== VIEW: EXPLORE (3-ZONE PORTRAIT) ==================== -->
+    <section id="view-explore" class="view view-game view-explore" aria-label="Explore flashcards">
+      <!-- Zone 1: Top Safe Zone (~15%) -->
+      <header class="zone-top">
+        <button type="button" class="icon-btn home-nav-btn" data-nav="home" aria-label="Home">
+          <span aria-hidden="true">🏠</span>
+        </button>
+        <div id="explore-dots" class="progress-dots" aria-label="Card progress"></div>
+        <button id="explore-topic-btn" type="button" class="topic-chip" aria-label="Change topic">
+          <span id="explore-topic-emoji" aria-hidden="true">🍎</span>
+        </button>
+      </header>
+
+      <!-- Zone 2: Center Visual Zone (~58%) -->
+      <main id="explore-stage" class="zone-center explore-center">
+        <button id="explore-card" type="button" class="explore-card" aria-label="Tap to hear word">
+          <div id="explore-art" class="explore-art"></div>
+          <div id="explore-word" class="explore-word"></div>
+        </button>
+
+        <button id="explore-sentence-btn" type="button" class="sentence-pill-btn" aria-label="Hear sentence">
+          <span class="sentence-bubble-icon" aria-hidden="true">💬</span>
+          <span id="explore-sentence-text" class="sentence-preview"></span>
+        </button>
+      </main>
+
+      <!-- Zone 3: Bottom Controls (~27%) -->
+      <footer class="zone-bottom explore-bottom">
+        <button id="btn-explore-prev" type="button" class="circle-nav-btn" aria-label="Previous card">
+          <span aria-hidden="true">◀</span>
+        </button>
+        <button id="btn-explore-speak" type="button" class="speaker-main-btn" aria-label="Speak word again">
+          <span aria-hidden="true">🔊</span>
+        </button>
+        <button id="btn-explore-next" type="button" class="circle-nav-btn" aria-label="Next card">
+          <span aria-hidden="true">▶</span>
+        </button>
+      </footer>
+    </section>
+
+    <!-- ==================== VIEW: QUIZ (3-ZONE PORTRAIT) ==================== -->
+    <section id="view-quiz" class="view view-game view-quiz" aria-label="Quiz game">
+      <!-- Zone 1: Top Safe Zone (~15%) -->
+      <header class="zone-top">
+        <button id="btn-quiz-home" type="button" class="icon-btn home-nav-btn" aria-label="Exit quiz">
+          <span aria-hidden="true">🏠</span>
+        </button>
+        <div id="quiz-stars" class="quiz-progress-stars" aria-label="Round progress"></div>
+        <div id="quiz-mode-badge" class="mode-badge-pill" aria-hidden="true">🎧</div>
+      </header>
+
+      <!-- Zone 2: Center Visual Zone (~58%) -->
+      <main class="zone-center quiz-center">
+        <!-- Giant Letter Banner for Phonics Mode -->
+        <div id="phonics-banner" class="phonics-banner is-hidden" aria-live="polite">
+          <span id="phonics-letter" class="phonics-letter">A</span>
+          <span class="phonics-prompt-dots" aria-hidden="true">is for...</span>
+        </div>
+
+        <div id="quiz-grid" class="quiz-grid" data-count="2"></div>
+      </main>
+
+      <!-- Zone 3: Bottom Controls (~27%) -->
+      <footer class="zone-bottom quiz-bottom">
+        <button id="btn-quiz-speak" type="button" class="speaker-main-btn" aria-label="Listen again">
+          <span aria-hidden="true">🔊</span>
+        </button>
+      </footer>
+    </section>
+
+    <!-- ==================== VIEW: ROUND CELEBRATION ==================== -->
+    <section id="view-celebrate" class="view view-celebrate" aria-label="Round complete">
+      <div id="celebrate-confetti" class="confetti-layer" aria-hidden="true"></div>
+
+      <div class="celebrate-content">
+        <div class="celebrate-stars-row" aria-hidden="true">
+          <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+        </div>
+        <h2 class="celebrate-title">Awesome!</h2>
+
+        <button id="celebrate-reward-card" type="button" class="reward-reveal-card" aria-label="Tap your new sticker">
+          <div id="celebrate-reward-badge" class="reward-tag">NEW STICKER!</div>
+          <div id="celebrate-reward-art" class="reward-art"></div>
+          <div id="celebrate-reward-name" class="reward-name"></div>
+        </button>
+
+        <div class="celebrate-actions">
+          <button id="btn-play-again" type="button" class="celebrate-btn btn-again" aria-label="Play again">
+            <span aria-hidden="true">🔄</span>
+            <span>Again</span>
+          </button>
+          <button id="btn-celebrate-stickers" type="button" class="celebrate-btn btn-stickers" aria-label="See stickers">
+            <span aria-hidden="true">🏆</span>
+            <span>Stickers</span>
+          </button>
+          <button type="button" class="celebrate-btn btn-home-round" data-nav="home" aria-label="Go home">
+            <span aria-hidden="true">🏠</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: STICKER WALL ==================== -->
+    <section id="view-stickers" class="view view-stickers" aria-label="Sticker Wall">
+      <header class="top-bar">
+        <button type="button" class="icon-btn home-nav-btn" data-nav="home" aria-label="Back to home">
+          <span aria-hidden="true">🏠</span>
+        </button>
+        <div id="sticker-wall-counter" class="top-title-pill">🏆 0 / 24</div>
+        <div id="sticker-wall-crowns" class="stat-pill stat-crowns is-hidden">
+          <span aria-hidden="true">👑</span>
+          <span id="sticker-crown-num">0</span>
+        </div>
+      </header>
+
+      <main id="sticker-grid" class="sticker-grid"></main>
+    </section>
+
+    <!-- ==================== VIEW: PARENT SETTINGS (繁體中文) ==================== -->
+    <section id="view-parent" class="view view-parent" lang="zh-Hant" aria-label="家長設定">
+      <header class="parent-header">
+        <button type="button" class="parent-back-btn" data-nav="home">← 返回遊戲</button>
+        <h2 class="parent-title">家長設定與學習總覽</h2>
+      </header>
+
+      <main class="parent-scroll">
+        <!-- Settings Card -->
+        <section class="parent-card">
+          <h3 class="parent-section-title">遊戲難度與語音</h3>
+
+          <div class="setting-row">
+            <div class="setting-label">
+              <strong>年齡難度檔位</strong>
+              <span>自動調整預設選項數與首頁推薦模式</span>
+            </div>
+            <div class="seg-group" id="setting-age-group">
+              <button type="button" class="seg-btn" data-age="1">4 歲</button>
+              <button type="button" class="seg-btn" data-age="2">5 歲</button>
+              <button type="button" class="seg-btn" data-age="3">6 歲</button>
+            </div>
+          </div>
+
+          <div class="setting-row">
+            <div class="setting-label">
+              <strong>測驗圖卡數量</strong>
+              <span>每次測驗同時顯示的選項張數</span>
+            </div>
+            <div class="seg-group" id="setting-options-group">
+              <button type="button" class="seg-btn" data-options="2">2 張</button>
+              <button type="button" class="seg-btn" data-options="3">3 張</button>
+              <button type="button" class="seg-btn" data-options="4">4 張</button>
+            </div>
+          </div>
+
+          <div class="setting-row">
+            <div class="setting-label">
+              <strong>英文朗讀語速</strong>
+              <span>建議幼兒使用 0.80～0.85 較清晰</span>
+            </div>
+            <div class="rate-control">
+              <input id="setting-rate-slider" type="range" min="0.70" max="1.00" step="0.02" value="0.82">
+              <span id="setting-rate-val" class="rate-badge">0.82x</span>
+              <button id="btn-test-voice" type="button" class="parent-small-btn">🔊 試聽</button>
+            </div>
+          </div>
+
+          <div class="setting-row setting-row-inline">
+            <div class="setting-label">
+              <strong>互動點擊與獎勵音效</strong>
+              <span>關閉後仍保留英文語音朗讀</span>
+            </div>
+            <label class="toggle-switch">
+              <input id="setting-sfx-toggle" type="checkbox" checked>
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+        </section>
+
+        <!-- Learning Progress Overview -->
+        <section class="parent-card">
+          <h3 class="parent-section-title">學習進度總覽</h3>
+          <div class="kpi-grid">
+            <div class="kpi-box">
+              <span class="kpi-num" id="kpi-stars">0</span>
+              <span class="kpi-label">累積星星 ⭐</span>
+            </div>
+            <div class="kpi-box">
+              <span class="kpi-num" id="kpi-stickers">0/24</span>
+              <span class="kpi-label">解鎖貼紙 🏆</span>
+            </div>
+            <div class="kpi-box">
+              <span class="kpi-num" id="kpi-mastered">0</span>
+              <span class="kpi-label">已熟練單字</span>
+            </div>
+            <div class="kpi-box">
+              <span class="kpi-num" id="kpi-review">0</span>
+              <span class="kpi-label">建議複習</span>
+            </div>
+          </div>
+          <p class="parent-note">註：答題畫面一律給星星鼓勵；此處「正確率／熟練度」僅統計首次就答對的紀錄，方便共讀繪本時加強練習。</p>
+          <div id="parent-mastery-list" class="mastery-list"></div>
+        </section>
+
+        <!-- Backup & Reset -->
+        <section class="parent-card">
+          <h3 class="parent-section-title">本機資料備份與管理</h3>
+          <div class="backup-actions">
+            <button id="btn-export-json" type="button" class="parent-action-btn btn-export">⬇️ 匯出 JSON 備份</button>
+            <label class="parent-action-btn btn-import">
+              ⬆️ 匯入 JSON 還原
+              <input id="input-import-json" type="file" accept="application/json,.json" hidden>
+            </label>
+          </div>
+          <div id="backup-status" class="backup-status is-hidden" role="status"></div>
+
+          <div class="danger-zone">
+            <button id="btn-reset-progress" type="button" class="parent-danger-btn">🗑️ 清除所有學習進度</button>
+          </div>
+        </section>
+      </main>
+    </section>
+
+    <!-- ==================== MODAL: EXIT QUIZ CONFIRM (KID ICON-ONLY) ==================== -->
+    <div id="modal-exit-quiz" class="modal-backdrop is-hidden" role="dialog" aria-modal="true" aria-label="Exit quiz confirmation">
+      <div class="modal-card modal-kid">
+        <div class="modal-kid-icon" aria-hidden="true">🏠 ?</div>
+        <div class="modal-kid-actions">
+          <button id="btn-exit-cancel" type="button" class="modal-icon-btn btn-no" aria-label="Stay in quiz">✕</button>
+          <button id="btn-exit-confirm" type="button" class="modal-icon-btn btn-yes" aria-label="Go back home">✓</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== MODAL: RESET CONFIRM (PARENT) ==================== -->
+    <div id="modal-reset-confirm" class="modal-backdrop is-hidden" lang="zh-Hant" role="dialog" aria-modal="true" aria-label="確認清除學習進度">
+      <div class="modal-card modal-parent">
+        <h3>確定要清除所有進度嗎？</h3>
+        <p>這將會重置累積星星、已解鎖貼紙與單字熟練度紀錄，建議先匯出 JSON 備份。</p>
+        <div class="modal-parent-actions">
+          <button id="btn-reset-cancel" type="button" class="parent-action-btn">取消</button>
+          <button id="btn-reset-yes" type="button" class="parent-danger-btn">確定清除</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== FX & TOAST LAYER ==================== -->
+    <div id="burst-layer" class="burst-layer" aria-hidden="true"></div>
+    <div id="toast" class="toast is-hidden" role="status" aria-live="polite"></div>
+    <div id="sw-update-bar" class="sw-update-bar is-hidden" lang="zh-Hant">
+      <span>有新版本可用</span>
+      <button id="btn-sw-reload" type="button">立即更新</button>
+    </div>
+  </div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

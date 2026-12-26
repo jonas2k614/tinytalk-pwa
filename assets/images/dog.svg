@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Dog">
+  <path d="M48 74 C24 80 20 122 36 134 C48 142 58 124 58 102 Z" fill="#9C6644" stroke="#3B2F2F" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M152 74 C176 80 180 122 164 134 C152 142 142 124 142 102 Z" fill="#9C6644" stroke="#3B2F2F" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="100" cy="106" r="58" fill="#E6BE8A" stroke="#3B2F2F" stroke-width="6"/>
+  <ellipse cx="76" cy="96" rx="18" ry="20" fill="#B07D62" opacity="0.55"/>
+  <ellipse cx="100" cy="126" rx="28" ry="20" fill="#FFF4E6"/>
+  <ellipse cx="100" cy="114" rx="11" ry="8" fill="#3B2F2F"/>
+  <path d="M100 122 L100 129 M88 129 Q100 139 112 129" fill="none" stroke="#3B2F2F" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M94 134 Q100 150 106 134 Z" fill="#FF6B8B" stroke="#3B2F2F" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="76" cy="96" r="6" fill="#3B2F2F"/>
+  <circle cx="74" cy="94" r="2" fill="#FFFFFF"/>
+  <circle cx="124" cy="96" r="6" fill="#3B2F2F"/>
+  <circle cx="122" cy="94" r="2" fill="#FFFFFF"/>
+  <ellipse cx="64" cy="112" rx="8" ry="4.5" fill="#FF9EB5" opacity="0.65"/>
+  <ellipse cx="136" cy="112" rx="8" ry="4.5" fill="#FF9EB5" opacity="0.65"/>
+</svg>
