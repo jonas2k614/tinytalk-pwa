@@ -5,7 +5,7 @@
  * - App shell, JS/CSS, vocab JSON, manifest: Network-First with 2000ms AbortController timeout
  */
 
-const CACHE_NAME = 'tinytalk-v1';
+const CACHE_NAME = 'tinytalk-v2';
 const NETWORK_TIMEOUT_MS = 2000;
 
 const PRECACHE_ASSETS = [
@@ -21,30 +21,76 @@ const PRECACHE_ASSETS = [
   './assets/icons/icon-192.png',
   './assets/icons/icon-512.png',
   './assets/icons/apple-touch-icon.png',
+  // Fruits
   './assets/images/apple.svg',
   './assets/images/banana.svg',
   './assets/images/grape.svg',
   './assets/images/peach.svg',
   './assets/images/strawberry.svg',
   './assets/images/watermelon.svg',
+  // Animals
   './assets/images/bear.svg',
   './assets/images/cat.svg',
   './assets/images/dog.svg',
   './assets/images/elephant.svg',
   './assets/images/fish.svg',
   './assets/images/rabbit.svg',
+  // Colors
   './assets/images/red.svg',
   './assets/images/blue.svg',
   './assets/images/yellow.svg',
   './assets/images/green.svg',
   './assets/images/orange.svg',
   './assets/images/purple.svg',
+  // Daily
   './assets/images/car.svg',
   './assets/images/book.svg',
   './assets/images/sun.svg',
   './assets/images/hat.svg',
   './assets/images/milk.svg',
-  './assets/images/tree.svg'
+  './assets/images/tree.svg',
+  // Vehicles
+  './assets/images/boat.svg',
+  './assets/images/firetruck.svg',
+  './assets/images/helicopter.svg',
+  './assets/images/plane.svg',
+  './assets/images/rocket.svg',
+  './assets/images/train.svg',
+  // Food
+  './assets/images/cake.svg',
+  './assets/images/egg.svg',
+  './assets/images/icecream.svg',
+  './assets/images/noodle.svg',
+  './assets/images/pizza.svg',
+  './assets/images/rice.svg',
+  // Nature
+  './assets/images/cloud.svg',
+  './assets/images/flower.svg',
+  './assets/images/leaf.svg',
+  './assets/images/moon.svg',
+  './assets/images/rain.svg',
+  './assets/images/star.svg',
+  // Body
+  './assets/images/ear.svg',
+  './assets/images/foot.svg',
+  './assets/images/hand.svg',
+  './assets/images/mouth.svg',
+  './assets/images/nose.svg',
+  './assets/images/teeth.svg',
+  // Toys
+  './assets/images/ball.svg',
+  './assets/images/drum.svg',
+  './assets/images/kite.svg',
+  './assets/images/puzzle.svg',
+  './assets/images/robot.svg',
+  './assets/images/yoyo.svg',
+  // Numbers
+  './assets/images/one.svg',
+  './assets/images/two.svg',
+  './assets/images/three.svg',
+  './assets/images/four.svg',
+  './assets/images/five.svg',
+  './assets/images/six.svg'
 ];
 
 self.addEventListener('install', (event) => {

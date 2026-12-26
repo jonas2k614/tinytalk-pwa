@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Rain">
+  <path d="M54 104 C34 104 26 90 28 74 C30 60 42 52 54 54 C60 32 82 22 104 28 C122 32 134 44 136 58 C154 58 168 70 166 86 C164 98 154 104 140 104 Z" fill="#BAE6FD" stroke="#3B2F2F" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="79" cy="72" r="4.5" fill="#3B2F2F"/>
+  <circle cx="77.4" cy="70.4" r="1.7" fill="#FFFFFF"/>
+  <circle cx="113" cy="72" r="4.5" fill="#3B2F2F"/>
+  <circle cx="111.4" cy="70.4" r="1.7" fill="#FFFFFF"/>
+  <ellipse cx="73" cy="80" rx="6.5" ry="3.8" fill="#FF9EB5" opacity="0.65"/>
+  <ellipse cx="119" cy="80" rx="6.5" ry="3.8" fill="#FF9EB5" opacity="0.65"/>
+  <path d="M 88 78 Q 96 87 104 78" fill="none" stroke="#3B2F2F" stroke-width="4.2" stroke-linecap="round"/>
+  <g fill="#4DABF7" stroke="#3B2F2F" stroke-width="4.5" stroke-linejoin="round">
+    <path d="M58 122 Q68 138 58 146 Q48 138 58 122 Z"/>
+    <path d="M100 132 Q110 148 100 156 Q90 148 100 132 Z"/>
+    <path d="M140 122 Q150 138 140 146 Q130 138 140 122 Z"/>
+    <path d="M78 154 Q88 170 78 178 Q68 170 78 154 Z"/>
+    <path d="M122 154 Q132 170 122 178 Q112 170 122 154 Z"/>
+  </g>
+</svg>

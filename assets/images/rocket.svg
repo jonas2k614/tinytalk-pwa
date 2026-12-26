@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Rocket">
+  <path d="M84 148 Q100 186 116 148 Q100 162 84 148 Z" fill="#FF922B" stroke="#3B2F2F" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M92 148 Q100 170 108 148 Z" fill="#FFD43B"/>
+  <path d="M68 116 L40 144 L48 152 L74 140 Z" fill="#FF595E" stroke="#3B2F2F" stroke-width="5.5" stroke-linejoin="round"/>
+  <path d="M132 116 L160 144 L152 152 L126 140 Z" fill="#FF595E" stroke="#3B2F2F" stroke-width="5.5" stroke-linejoin="round"/>
+  <path d="M100 22 C126 42 134 86 130 144 L70 144 C66 86 74 42 100 22 Z" fill="#FFFFFF" stroke="#3B2F2F" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M100 22 C114 34 122 50 126 64 L74 64 C78 50 86 34 100 22 Z" fill="#FF595E" stroke="#3B2F2F" stroke-width="5.5" stroke-linejoin="round"/>
+  <circle cx="100" cy="96" r="20" fill="#74C0FC" stroke="#3B2F2F" stroke-width="5.5"/>
+  <circle cx="94" cy="90" r="5" fill="#FFFFFF" opacity="0.8"/>
+</svg>

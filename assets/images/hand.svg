@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Hand">
+  <path d="M56 124 L42 94 C38 86 48 78 56 86 L68 104 L66 56 C66 46 80 46 80 56 L82 94 L88 42 C88 32 102 32 102 42 L102 92 L110 46 C110 36 124 38 124 48 L120 96 L132 64 C134 54 148 58 144 68 L136 118 C134 150 118 170 96 170 C72 170 58 152 56 124 Z" fill="#FFD6BA" stroke="#3B2F2F" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="82" cy="130" r="4.2" fill="#3B2F2F"/>
+  <circle cx="80.4" cy="128.4" r="1.7" fill="#FFFFFF"/>
+  <circle cx="110" cy="130" r="4.2" fill="#3B2F2F"/>
+  <circle cx="108.4" cy="128.4" r="1.7" fill="#FFFFFF"/>
+  <ellipse cx="76" cy="138" rx="6.5" ry="3.8" fill="#FF9EB5" opacity="0.65"/>
+  <ellipse cx="116" cy="138" rx="6.5" ry="3.8" fill="#FF9EB5" opacity="0.65"/>
+  <path d="M 88 136 Q 96 145 104 136" fill="none" stroke="#3B2F2F" stroke-width="4.2" stroke-linecap="round"/>
+</svg>

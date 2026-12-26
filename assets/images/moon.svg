@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Moon">
+  <path d="M128 34 C82 34 46 68 46 110 C46 150 82 176 128 172 C146 170 160 162 168 152 C144 156 112 144 106 110 C100 76 118 48 144 38 C138 35 133 34 128 34 Z" fill="#FFD93D" stroke="#3B2F2F" stroke-width="6" stroke-linejoin="round"/>
+  <polygon points="150,52 154,62 164,62 156,68 159,78 150,72 141,78 144,68 136,62 146,62" fill="#FFF3BF" stroke="#3B2F2F" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="80" cy="108" r="5.5" fill="#3B2F2F"/>
+  <circle cx="78" cy="106" r="1.8" fill="#FFFFFF"/>
+  <ellipse cx="76" cy="120" rx="7" ry="4" fill="#FF9EB5" opacity="0.7"/>
+  <path d="M84 124 Q94 132 102 122" fill="none" stroke="#3B2F2F" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

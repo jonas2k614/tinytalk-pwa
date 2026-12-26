@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Ball">
+  <circle cx="100" cy="100" r="68" fill="#FFFFFF" stroke="#3B2F2F" stroke-width="6"/>
+  <path d="M100 32 C126 54 126 146 100 168 C74 146 74 54 100 32 Z" fill="#FF6B6B" stroke="#3B2F2F" stroke-width="5"/>
+  <path d="M36 78 C64 66 136 66 164 78" fill="none" stroke="#3B2F2F" stroke-width="5"/>
+  <path d="M36 122 C64 134 136 134 164 122" fill="none" stroke="#3B2F2F" stroke-width="5"/>
+  <circle cx="100" cy="100" r="20" fill="#FFD93D" stroke="#3B2F2F" stroke-width="5"/>
+  <path d="M52 54 Q66 44 82 42" fill="none" stroke="#4DABF7" stroke-width="9" stroke-linecap="round"/>
+</svg>

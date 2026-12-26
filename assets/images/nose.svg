@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Nose">
+  <ellipse cx="100" cy="116" rx="58" ry="44" fill="#FFD6BA" stroke="#3B2F2F" stroke-width="6"/>
+  <path d="M84 42 C84 74 68 94 64 110 C60 128 74 144 100 144 C126 144 140 128 136 110 C132 94 116 74 116 42" fill="#FFD6BA" stroke="#3B2F2F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="82" cy="126" rx="10" ry="7" fill="#3B2F2F" opacity="0.75"/>
+  <ellipse cx="118" cy="126" rx="10" ry="7" fill="#3B2F2F" opacity="0.75"/>
+  <ellipse cx="96" cy="96" rx="8" ry="12" fill="#FFF0E5" opacity="0.8"/>
+</svg>

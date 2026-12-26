@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Mouth">
+  <path d="M32 96 Q68 62 100 78 Q132 62 168 96 Q142 152 100 152 Q58 152 32 96 Z" fill="#FF5D8F" stroke="#3B2F2F" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M46 98 Q100 108 154 98 Q134 140 100 140 Q66 140 46 98 Z" fill="#9D174D" stroke="#3B2F2F" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M58 98 L142 98 L136 112 L64 112 Z" fill="#FFFFFF" stroke="#3B2F2F" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M74 134 Q100 116 126 134 Q100 144 74 134 Z" fill="#FF8FA3"/>
+</svg>

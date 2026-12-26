@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Plane">
+  <path d="M72 92 L50 42 L84 46 L112 86 Z" fill="#FF6B6B" stroke="#3B2F2F" stroke-width="5.5" stroke-linejoin="round"/>
+  <path d="M40 94 L26 68 L48 70 L60 92 Z" fill="#FF6B6B" stroke="#3B2F2F" stroke-width="5.5" stroke-linejoin="round"/>
+  <path d="M36 106 C36 86 64 80 124 80 C156 80 176 92 176 106 C176 120 156 128 124 128 L56 128 C42 128 36 118 36 106 Z" fill="#FFFFFF" stroke="#3B2F2F" stroke-width="6"/>
+  <path d="M138 84 C156 85 166 94 166 102 L138 102 Z" fill="#74C0FC" stroke="#3B2F2F" stroke-width="4.5" stroke-linejoin="round"/>
+  <circle cx="78" cy="102" r="7" fill="#74C0FC" stroke="#3B2F2F" stroke-width="3.5"/>
+  <circle cx="100" cy="102" r="7" fill="#74C0FC" stroke="#3B2F2F" stroke-width="3.5"/>
+  <circle cx="122" cy="102" r="7" fill="#74C0FC" stroke="#3B2F2F" stroke-width="3.5"/>
+  <path d="M84 114 L64 158 L98 156 L124 118 Z" fill="#4DABF7" stroke="#3B2F2F" stroke-width="5.5" stroke-linejoin="round"/>
+</svg>

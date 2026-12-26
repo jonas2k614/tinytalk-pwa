@@ -505,7 +505,7 @@ function finishQuizRound() {
     }
   } else {
     state.lastRewardItem = null;
-    tagEl.textContent = `ALL 24 COLLECTED!`;
+    tagEl.textContent = `ALL ${allItemIds.length} COLLECTED!`;
     artEl.innerHTML = '<span class="vocab-fallback-emoji" aria-label="Golden Crown">👑</span>';
     nameEl.textContent = `Crown #${reward.crowns}`;
   }
@@ -540,39 +540,61 @@ function renderStickerWall() {
   const grid = $('sticker-grid');
   grid.innerHTML = '';
 
-  for (const item of state.db.items) {
-    const unlocked = unlockedSet.has(item.id);
-    const tile = document.createElement('button');
-    tile.type = 'button';
-    tile.className = `sticker-tile ${unlocked ? 'is-unlocked' : 'is-locked'}`;
-    tile.setAttribute('aria-label', unlocked ? item.word : 'Locked sticker');
+  for (const cat of state.db.categories) {
+    const catItems = state.db.items.filter((it) => it.category === cat.id);
+    const unlockedInCat = catItems.filter((it) => unlockedSet.has(it.id)).length;
 
-    const artWrap = document.createElement('div');
-    artWrap.className = 'sticker-art';
-    renderArtwork(artWrap, item);
+    const section = document.createElement('section');
+    section.className = 'sticker-section';
 
-    const wordEl = document.createElement('span');
-    wordEl.className = 'sticker-word';
-    wordEl.textContent = unlocked ? item.word : '? ? ?';
+    const header = document.createElement('div');
+    header.className = 'sticker-cat-header';
+    header.innerHTML = `
+      <span class="sticker-cat-name">${cat.emoji} ${cat.label}</span>
+      <span class="sticker-cat-count">${unlockedInCat} / ${catItems.length}</span>
+    `;
+    section.appendChild(header);
 
-    tile.appendChild(artWrap);
-    tile.appendChild(wordEl);
+    const catGrid = document.createElement('div');
+    catGrid.className = 'sticker-cat-grid';
 
-    tile.addEventListener('click', () => {
-      if (!unlocked) {
+    for (const item of catItems) {
+      const unlocked = unlockedSet.has(item.id);
+      const tile = document.createElement('button');
+      tile.type = 'button';
+      tile.className = `sticker-tile ${unlocked ? 'is-unlocked' : 'is-locked'}`;
+      tile.setAttribute('aria-label', unlocked ? item.word : 'Locked sticker');
+
+      const artWrap = document.createElement('div');
+      artWrap.className = 'sticker-art';
+      renderArtwork(artWrap, item);
+
+      const wordEl = document.createElement('span');
+      wordEl.className = 'sticker-word';
+      wordEl.textContent = unlocked ? item.word : '? ? ?';
+
+      tile.appendChild(artWrap);
+      tile.appendChild(wordEl);
+
+      tile.addEventListener('click', () => {
+        if (!unlocked) {
+          if (isTapLocked()) return;
+          audio.playTap();
+          return;
+        }
         if (isTapLocked()) return;
         audio.playTap();
-        return;
-      }
-      if (isTapLocked()) return;
-      audio.playTap();
-      tile.classList.remove('is-bouncing');
-      void tile.offsetWidth;
-      tile.classList.add('is-bouncing');
-      audio.speak(item.word);
-    });
+        tile.classList.remove('is-bouncing');
+        void tile.offsetWidth;
+        tile.classList.add('is-bouncing');
+        audio.speak(item.word);
+      });
 
-    grid.appendChild(tile);
+      catGrid.appendChild(tile);
+    }
+
+    section.appendChild(catGrid);
+    grid.appendChild(section);
   }
 }
 

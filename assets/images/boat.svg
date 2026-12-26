@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Boat">
+  <path d="M98 32 L98 118" stroke="#8D5524" stroke-width="7" stroke-linecap="round"/>
+  <path d="M102 36 L154 106 L102 106 Z" fill="#FF6B6B" stroke="#3B2F2F" stroke-width="5.5" stroke-linejoin="round"/>
+  <path d="M94 48 L52 106 L94 106 Z" fill="#FFD93D" stroke="#3B2F2F" stroke-width="5.5" stroke-linejoin="round"/>
+  <path d="M32 116 L168 116 L150 156 Q100 164 50 156 Z" fill="#4DABF7" stroke="#3B2F2F" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="72" cy="136" r="7" fill="#FFFFFF" stroke="#3B2F2F" stroke-width="3.5"/>
+  <circle cx="100" cy="136" r="7" fill="#FFFFFF" stroke="#3B2F2F" stroke-width="3.5"/>
+  <circle cx="128" cy="136" r="7" fill="#FFFFFF" stroke="#3B2F2F" stroke-width="3.5"/>
+  <path d="M22 164 Q42 154 62 164 T102 164 T142 164 T178 164" fill="none" stroke="#38BDF8" stroke-width="7" stroke-linecap="round"/>
+</svg>

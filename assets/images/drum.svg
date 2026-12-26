@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Drum">
+  <line x1="48" y1="30" x2="86" y2="74" stroke="#8D5524" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="88" cy="76" r="10" fill="#FFD43B" stroke="#3B2F2F" stroke-width="4.5"/>
+  <line x1="152" y1="30" x2="114" y2="74" stroke="#8D5524" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="112" cy="76" r="10" fill="#FFD43B" stroke="#3B2F2F" stroke-width="4.5"/>
+  <path d="M40 86 L40 144 C40 158 68 168 100 168 C132 168 160 158 160 144 L160 86 Z" fill="#FF6B6B" stroke="#3B2F2F" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M46 104 L74 156 L100 104 L126 156 L154 104" fill="none" stroke="#FFD93D" stroke-width="6" stroke-linejoin="round"/>
+  <ellipse cx="100" cy="86" rx="60" ry="18" fill="#FFF9DB" stroke="#3B2F2F" stroke-width="6"/>
+</svg>

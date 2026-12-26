@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Kite">
+  <path d="M100 134 Q82 152 104 164 Q122 174 108 186" fill="none" stroke="#3B2F2F" stroke-width="5" stroke-linecap="round"/>
+  <polygon points="88,154 100,148 100,160" fill="#4ECDC4" stroke="#3B2F2F" stroke-width="3"/>
+  <polygon points="116,166 104,160 104,172" fill="#FFD93D" stroke="#3B2F2F" stroke-width="3"/>
+  <polygon points="100,24 154,78 100,138 46,78" fill="#FF6B6B" stroke="#3B2F2F" stroke-width="6" stroke-linejoin="round"/>
+  <polygon points="100,24 154,78 100,78" fill="#FFD93D" stroke="#3B2F2F" stroke-width="4.5" stroke-linejoin="round"/>
+  <polygon points="100,78 46,78 100,138" fill="#4DABF7" stroke="#3B2F2F" stroke-width="4.5" stroke-linejoin="round"/>
+  <line x1="100" y1="24" x2="100" y2="138" stroke="#3B2F2F" stroke-width="5"/>
+  <line x1="46" y1="78" x2="154" y2="78" stroke="#3B2F2F" stroke-width="5"/>
+</svg>

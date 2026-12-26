@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Noodle">
+  <path d="M76 34 L154 24 M76 50 L156 44" stroke="#8D5524" stroke-width="7" stroke-linecap="round"/>
+  <path d="M68 46 Q60 72 68 96 M84 42 Q76 70 84 96 M100 44 Q92 70 100 96" fill="none" stroke="#FFD43B" stroke-width="8" stroke-linecap="round"/>
+  <path d="M32 96 L168 96 C168 144 140 166 100 166 C60 166 32 144 32 96 Z" fill="#FF6B6B" stroke="#3B2F2F" stroke-width="6" stroke-linejoin="round"/>
+  <rect x="70" y="164" width="60" height="12" rx="6" fill="#E04848" stroke="#3B2F2F" stroke-width="5"/>
+  <ellipse cx="100" cy="96" rx="68" ry="14" fill="#FFF3BF" stroke="#3B2F2F" stroke-width="5.5"/>
+  <circle cx="126" cy="94" r="12" fill="#FFFFFF" stroke="#3B2F2F" stroke-width="3.5"/>
+  <circle cx="126" cy="94" r="5" fill="#FF8FA3"/>
+  <circle cx="82" cy="134" r="4.8" fill="#3B2F2F"/>
+  <circle cx="80.4" cy="132.4" r="1.7" fill="#FFFFFF"/>
+  <circle cx="118" cy="134" r="4.8" fill="#3B2F2F"/>
+  <circle cx="116.4" cy="132.4" r="1.7" fill="#FFFFFF"/>
+  <ellipse cx="76" cy="142" rx="6.5" ry="3.8" fill="#FFB3C6" opacity="0.65"/>
+  <ellipse cx="124" cy="142" rx="6.5" ry="3.8" fill="#FFB3C6" opacity="0.65"/>
+  <path d="M 91 140 Q 100 149 109 140" fill="none" stroke="#3B2F2F" stroke-width="4.2" stroke-linecap="round"/>
+</svg>

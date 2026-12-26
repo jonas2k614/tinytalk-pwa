@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Cake">
+  <rect x="94" y="34" width="12" height="32" rx="4" fill="#74C0FC" stroke="#3B2F2F" stroke-width="4.5"/>
+  <path d="M100 16 Q110 26 100 36 Q90 26 100 16 Z" fill="#FFD43B" stroke="#3B2F2F" stroke-width="4"/>
+  <rect x="40" y="72" width="120" height="86" rx="18" fill="#FFE0B2" stroke="#3B2F2F" stroke-width="6"/>
+  <path d="M40 94 Q55 112 70 94 Q85 112 100 94 Q115 112 130 94 Q145 112 160 94 L160 86 Q160 72 146 72 L54 72 Q40 72 40 86 Z" fill="#FF8FA3" stroke="#3B2F2F" stroke-width="5.5" stroke-linejoin="round"/>
+  <rect x="42" y="122" width="116" height="14" fill="#FF6B6B"/>
+  <ellipse cx="100" cy="162" rx="74" ry="12" fill="#E9ECEF" stroke="#3B2F2F" stroke-width="5"/>
+  <circle cx="70" cy="68" r="9" fill="#FF4D6D" stroke="#3B2F2F" stroke-width="4"/>
+  <circle cx="130" cy="68" r="9" fill="#FF4D6D" stroke="#3B2F2F" stroke-width="4"/>
+</svg>

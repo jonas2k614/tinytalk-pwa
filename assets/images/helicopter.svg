@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Helicopter">
+  <line x1="36" y1="44" x2="164" y2="44" stroke="#3B2F2F" stroke-width="9" stroke-linecap="round"/>
+  <line x1="100" y1="44" x2="100" y2="68" stroke="#3B2F2F" stroke-width="8" stroke-linecap="round"/>
+  <path d="M128 96 L174 88 L174 106 L128 112 Z" fill="#4ECDC4" stroke="#3B2F2F" stroke-width="5.5" stroke-linejoin="round"/>
+  <circle cx="174" cy="96" r="12" fill="#FFD93D" stroke="#3B2F2F" stroke-width="4.5"/>
+  <ellipse cx="92" cy="106" rx="52" ry="38" fill="#4ECDC4" stroke="#3B2F2F" stroke-width="6"/>
+  <path d="M50 96 C54 74 74 68 96 70 L96 106 L48 106 Z" fill="#BAE6FD" stroke="#3B2F2F" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M62 154 L128 154 M76 142 L76 154 M114 142 L114 154" stroke="#3B2F2F" stroke-width="7" stroke-linecap="round"/>
+  <path d="M56 154 Q46 154 44 146" fill="none" stroke="#3B2F2F" stroke-width="7" stroke-linecap="round"/>
+</svg>
